@@ -16,3 +16,9 @@ Here is an article by Chris McCraw ( :man_astronaut: ) tech lead at netlify wich
 I skimmed it and I found a sentence where Chris McCraw says my version of node.js is to new. 😸 
 
 Next I will try Wes Bos's ( 👑 ) recommendation "Now"
+[https://zeit.co/now](https://zeit.co/now)
+
+My deploy failed again 😸 
+Another day tomorrow, more practice.
+Enjoy your weekend folks!
+
